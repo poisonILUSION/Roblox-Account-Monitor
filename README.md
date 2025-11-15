@@ -108,7 +108,7 @@ MIT License - Sinta-se livre para usar e modificar!
 
 ## 👨‍💻 Autor
 
-**Panda28007** - [GitHub](https://github.com/Panda28007)
+**Poison**
 
 ---
 
