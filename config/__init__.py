@@ -1,0 +1,1 @@
+"""--- CONFIG PACKAGE PARA BOTMONITOR ---"""

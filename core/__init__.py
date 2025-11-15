@@ -1,0 +1,1 @@
+"""--- PACOTE CORE DO BOTMONITOR ---"""
